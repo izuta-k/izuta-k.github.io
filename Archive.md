@@ -1,7 +1,7 @@
 ---
 layout: default
-title: ARCHIVE
-permalink: /posts/
+title: Writing
+permalink: /writing
 ---
 
 

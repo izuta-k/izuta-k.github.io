@@ -1,7 +1,7 @@
 ---
 layout: default
-title: RESEARCH
-permalink: /research/
+title: Projects
+permalink: /projects
 ---
 
 <div>

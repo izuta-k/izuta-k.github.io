@@ -1,6 +1,8 @@
 - name: Homepage
   link: /
-- name: Me
-  link: /me.html
-- name: Posts
-  link: /posts.html
+- name: About
+  link: /about
+- name: Writing
+  link: /writing
+- name: Projects
+  link: /projects

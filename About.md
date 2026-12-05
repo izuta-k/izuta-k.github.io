@@ -1,7 +1,7 @@
 ---
 layout: default
-title: ME
-permalink: /me/
+title: About
+permalink: /about
 ---
 
 I am an aspiring urban scholar with a bachelors in Political Science and Public Administration, focused on the intersection of urban social engineering, informal social networks, and socio-spatial resilience. My current goal is a masters in urban studies.
@@ -12,7 +12,7 @@ Right now I am interested in learning more about how massive projects made by th
 
 
 ## Technical
-> Data & Spatial: Python (NumPy, pandas, matplotlib, SciPy), QGIS, SQL, Excel
+> Data & Spatial: Python (NumPy, pandas, matplotlib), QGIS, SQL, Excel
 > Systems & Web: Jupyter, Git, HTML, CSS
 
 ## Languages

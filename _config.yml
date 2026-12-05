@@ -18,11 +18,14 @@ defaults:
 
 navbar:
  - name: "Homepage"
-   link: ""
- - name: "Me"
-   link: "Me.html"
- - name: "Posts"
-   link: "posts.html"
+   link: "homepage.html"
+ - name: "About"
+   link: "about.html"
+ - name: "Writing"
+   link: "writing.html"
+ - name: "Projects"
+   link: "projects.html"
+
 
 
 plugins:
