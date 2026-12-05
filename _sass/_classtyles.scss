@@ -15,6 +15,7 @@
 .site-brand{
     font-weight:700;
     font-size: 1.25rem;
+    padding-left:5px;
     color: var(--text-main);
     text-decoration:none;
 }
@@ -27,6 +28,7 @@
     list-style:none;
     margin:0;
     padding:0;
+    padding-right:14px;
     flex-direction: row;
     align-items: center;
 }
@@ -110,3 +112,20 @@
 .list-item a{color:var(--text-muted); text-decoration:none; text-transform:lowercase;}
 
 
+
+.home-cards{
+    display: grid;
+    border-width: 2px;
+    border-color: var(--footer-background);
+
+}
+
+.home-cards:hover {border:2px groove var(--accent);}
+.home-cards a{color:var(--text-muted); text-decoration:none; text-transform:lowercase;}
+
+.home-grid{
+    display: inline-grid;
+    border-width: 3px;
+    border-color: var(--accent);
+    justify-content: center;
+}
