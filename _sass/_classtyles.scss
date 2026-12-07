@@ -6,6 +6,7 @@
     border-radius: 5px;
 }
 
+
 .site-nav{
     display:flex;
     justify-content: space-between;
@@ -58,6 +59,17 @@
     border-style: solid none none none;
     border-color: var(--border-color);
     border-radius: 5px;
+    background-image: repeating-linear-gradient(
+    -40deg,
+    transparent,
+    transparent 6px,
+    rgba(130, 130, 130, 0.16) 6px,
+    rgba(130, 130, 130, 0.16) 7px
+  );
+ }
+
+ .site-footer h3{
+    color:#050505;
  }
 
 .footer-content{
@@ -79,7 +91,13 @@
 
 .footer-block{
     align-items: center;
-
+    background-image: repeating-linear-gradient(
+    -60deg,
+    transparent,
+    transparent 6px,
+    rgba(10, 3, 3, 0.16) 6px,
+    rgba(130, 130, 130, 0.16) 7px
+  );
 }
 
 .footer-links{
@@ -113,19 +131,85 @@
 
 
 
-.home-cards{
+/* HOMEPAGE STUFF */
+/* HOMEPAGE STUFF */
+/* HOMEPAGE STUFF */
+/* HOMEPAGE STUFF */
+
+.split-boxes{
     display: grid;
-    border-width: 2px;
-    border-color: var(--footer-background);
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.box {
+    box-sizing: border-box;
+    border: 1px solid #7ecace;
+    border-radius: 6px;
+    padding: 0.5rem;
 
 }
 
-.home-cards:hover {border:2px groove var(--accent);}
-.home-cards a{color:var(--text-muted); text-decoration:none; text-transform:lowercase;}
+.box:hover{
+    background-image: repeating-linear-gradient(
+    -40deg,
+    transparent,
+    transparent 6px,
+    rgba(130, 130, 130, 0.16) 6px,
+    rgba(130, 130, 130, 0.16) 7px
+  );
+}
 
-.home-grid{
-    display: inline-grid;
-    border-width: 3px;
-    border-color: var(--accent);
-    justify-content: center;
+
+.box li:hover{
+    background-color: #3121215e;
+}
+
+.box h3 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    font-size: 2rem;
+    font-family: "Bitcount Grid Double", system-ui;
+    font-weight: 300;
+}
+
+.box li h5{
+    margin-top: 3px;
+    text-align: center;
+}
+
+.box p{
+    font-size:small;
+}
+
+.box ul {
+    list-style:none;
+    margin: 0;
+    padding-left: 0;
+}
+
+.box li {
+    padding: 0.45rem 0.6rem;
+    border-radius: 4px;
+    margin-bottom: 0.55rem;
+    line-height: 1.4;
+    text-decoration:none;
+}
+
+
+.item-date {
+    display: block;
+    font-size: 0.8rem;
+    opacity: 0.65;
+}
+
+
+.badge {
+    color: #5899da;
+    font-size: 0.78rem;
+    padding: 2px 6px;
+    border: 1px solid #5899da;
+    border-radius: 4px;
+    opacity: 0.75;
 }

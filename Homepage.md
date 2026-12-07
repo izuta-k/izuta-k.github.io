@@ -8,25 +8,38 @@ permalink: /
 <p> Lately I have started a lot of technical projects and I wanted to turn the blog format into a more flexible form. Thats why the style is kinda bland right now. I am no graphics designer after all. In a couple of weeks I hope that I will put the blog into its rails for my new purposes. </p>
 
 
-<div class="home-grid">
+<div class="split-boxes">
     
-    <div class="home-grid">
+
+    <div class="box">
+
     <h3> Latest Project </h3>
-    {% for post in site.research %}
-        <div class="home-cards">
-        <h4><a href="{{ post.url | relative.url}}"></a></h4>
-        <p>{{ post.excerpt | strip_html | truncatewords: 30}}</p>
-        </div>
+        <ul>
+        {% for post in site.research %}
+            <a href="{{ post.url | relative_url}}">
+            <li class="box">
+                <h5>{{ post.title }}</h5>
+                <p>{{ post.excerpt | strip_html | truncatewords: 30}}</p>
+                <span class="badge">{{post.type}}</span>
+            </li>
+            </a>
     {% endfor %}
+    </ul>
     </div>
 
-    <div class="home-grid">
+    <div class="box">
+
     <h3>Latest Writings</h3>
+    
+    <ul>
     {% for post in site.posts limit:4 %}
-        <div class="home-cards">
-        <h5><a href="{{ post.url | relative_url}}">{{ post.title}}</a></h5>
-        <p>{{ post.excerpt | strip_html | truncatewords: 18}}</p>
-        </div>
+        <a href="{{ post.url | relative_url}}">
+        <li class="box">
+            <h5>{{ post.title}}</h5>
+            <p>{{ post.excerpt | strip_html | truncatewords: 18}}</p>
+        </li>
+        </a>
     {% endfor %}
+    </ul>
     </div>
 </div>

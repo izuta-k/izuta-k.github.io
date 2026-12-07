@@ -1,9 +1,10 @@
 ---
 layout: post
-title: "Social Reconstruction of the Working Class by Mass Housing Policies in Turkey"
-type: "Working Paper"
+title: Social Reconstruction of the Working Class by Mass Housing Policies in Turkey
+type: Working Paper
 date: 2026-02-28
-excerpt: "An analysis of the state led social engineering and urban transformation in Turkey."
+excerpt: An analysis of the state led social engineering and urban transformation in Turkey.
+homepagetitle: Working Paper
 ---
 
 ## Social Reconstruction of the Working Class by Mass Housing Policies in Turkey
